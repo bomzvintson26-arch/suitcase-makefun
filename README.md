@@ -1,30 +1,13 @@
-# suitcase-makefun
+# One Line From Your Suitcase After the Trip
 
-🧳 Koper seru untuk bersenang-senang: ide packing cerdas, desain koper lucu, dan tantangan perjalanan hemat ruang.
+[![make.fun · u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d)
+[![rank](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d/bomzvintson26-arch/suitcase-makefun/rank.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d)
+[![reward](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d/bomzvintson26-arch/suitcase-makefun/reward.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d)
 
-## Tentang
+[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d)
 
-Repo **makefun** ini mengumpulkan trik melipat, checklist perjalanan, dan konsep suitcase yang menyenangkan — dari koper kursi sampai koper meja lipat.
+> Three airports, one broken wheel, and a snow globe in my ribs — then you left me zipped in the hall. Next trip, I'm packing you.
 
-## Website
+Run: `node main.ts` (no dependencies)
 
-- Website: https://github.com/bomzvintson26-arch/suitcase-makefun
-- Topik: `makefun` · `bounty` · `makefun-bounty`
-
-## Bounty 🏆
-
-Bounty komunitas makefun (tanpa hadiah uang yang dijanjikan di repo ini — pengakuan di README untuk kontribusi terpilih):
-
-1. Packing challenge: 7 hari perjalanan hanya dengan koper kabin (foto + daftar isi).
-2. Desain stiker / cover koper paling seru (SVG/PNG bebas hak cipta).
-3. Checklist packing interaktif / printable.
-
-Cara ikut: buka Issue berjudul `[bounty] ...`, lalu kirim Pull Request.
-
-## Ide awal
-
-- [ ] Checklist kabin vs bagasi
-- [ ] Galeri desain cover koper
-- [ ] Tips anti-kerut
-
-Lisensi kontribusi: MIT kecuali dinyatakan lain.
+Entered in make.fun: https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d
