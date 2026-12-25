@@ -1,6 +1,6 @@
 import os
 
-LINE = "I came home sunburned and smiling, still guarding one damp swimsuit and a seashell that refuses to stop whispering."
+LINE = "I carried your just-in-case shoes through three airports; you wore sandals, then left me unopened with the damp laundry."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
